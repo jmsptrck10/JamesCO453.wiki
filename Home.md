@@ -5,7 +5,7 @@ T
 his app is a distance converter that allows the user to convert a distance between miles, feet and metres, using appropriate conversion factors.
 
 ## User Requirements 
-### Basic Features (45%)
+### Basic Features 
 
 1. It outputs a heading with the name of the application and the name of the programmer.
 2. It inputs any valid distance measured in miles
@@ -18,7 +18,7 @@ The input and output accept numbers that include the decimal point.
 This app can use the fact that 1.0 miles is exactly 5280 feet.      
 This app can use the fact that 1.0 miles contains 1609.34 metres     
 
-### Advanced Features (75%)
+### Advanced Features 
 
  7. It prompts the user to select which unit to convert from (Miles, Feet or Metres)
  8. It prompts the user to select which unit to convert to (Miles, feet or Metres)
