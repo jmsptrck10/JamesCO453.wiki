@@ -76,17 +76,16 @@ DistanceConverter:
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
-*The student must replace this screen shot with a similar one containing their name.*
-![Screen Shot]()
+![Screen Shot](https://github.com/jmsptrck10/JamesCO453/blob/master/screenshot1.jpg)
 ### Screen Shot 2 
 Entering an invalid distance. 
-![Screen Shot]()
+![Screen Shot](https://github.com/jmsptrck10/JamesCO453/blob/master/screenshot2.jpg)
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
-![Screen Shot]()
+![Screen Shot](https://github.com/jmsptrck10/JamesCO453/blob/master/screenshot3.jpg)
 
 ## Feature Testing
 ### Unit Testing (50% of Testing)
