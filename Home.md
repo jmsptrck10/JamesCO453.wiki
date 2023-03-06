@@ -84,6 +84,7 @@ Entering an invalid distance.
 
 
 ![Screen Shot](https://github.com/jmsptrck10/JamesCO453/blob/master/screenshot2.jpg)
+
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
 ### Screen Shot 3
