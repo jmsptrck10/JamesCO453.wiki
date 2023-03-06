@@ -39,25 +39,46 @@ Start -> OutputHeading() -> ChooseUnits() -> InputWeight(unitChoice) -> InputHei
 -> CalculateBMI(unitChoice) -> CalculateWeightStatus(bmi) -> OutputBMI(bmi) -> OutputWeightStatus(weightStatus)
 -> CheckBMIWarnings() -> End.
 ### UML Class Diagram 
-*The student should add a full class diagram here*
+
+        BMI             
+
+ - UNDERWEIGHT_BMI: double
+ - NORMAL_BMI: double
+ - OVERWEIGHT_BMI: double
+ - OBESE_CLASS_1_BMI: double
+ - OBESE_CLASS_2_BMI: double
+ - OBESE_CLASS_3_BMI: double
+ - weight: double
+ - height: double
+ - unitChoice: string
+
+ + Run(): void|
+ - OutputHeading(): void
+ - ChooseUnits(): string
+ - InputWeight(unitChoice: string): void
+ - InputHeight(unitChoice: string): void
+ - CalculateBMI(unitChoice: string): double
+ - CalculateWeightStatus(bmi: double): string
+ - OutputBMI(bmi: double): void
+ - OutputWeightStatus(weightStatus: string): void
+
+
+
 ## Testing
 ### Console Screen Shots
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
 1. Starting the Application
+![BMI Calculator]()
 2. Inputting values
+![BMI Calculator]()
 3. Outputting results
-4. Displaying a message to BAME groups    
+![BMI Calculator]()
+4. Displaying a message to BAME groups
+![BMI Calculator]() 
 
-*Please replace this example console screen shot*    
+ 
 
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
-
-### Web Screen Shots 
-*Please replace or remove these web example screen shots*    
-
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
+  
     
 ### BMI Chart Used
 
