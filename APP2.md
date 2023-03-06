@@ -66,15 +66,9 @@ Start -> OutputHeading() -> ChooseUnits() -> InputWeight(unitChoice) -> InputHei
 
 ## Testing
 ### Console Screen Shots
-*The student should add one or more example screen shot(s) here which shows the application from start to finish*
-1. Starting the Application
-![BMI Calculator]()
-2. Inputting values
-![BMI Calculator]()
-3. Outputting results
-![BMI Calculator]()
-4. Displaying a message to BAME groups
-![BMI Calculator]() 
+![ss1](https://user-images.githubusercontent.com/114736378/223139103-a682ff94-f62c-411c-9c25-e90af6a554d5.jpg)
+
+![ss2](https://user-images.githubusercontent.com/114736378/223139147-089c2c3c-b8be-4780-a0f6-6ef1a9d168a6.jpg)
 
  
 
@@ -117,8 +111,8 @@ Start -> OutputHeading() -> ChooseUnits() -> InputWeight(unitChoice) -> InputHei
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Add a constructor to initialize the weight, height, and unitChoice fields.
+2. Add a validation method to check that the user's input for height is within a realistic range.
+3. Change the CalculateBMI() method to return a tuple containing both the BMI value and weight category.
+4. Modify the InputWeight() method to use separate methods for validating metric and imperial weights.
+5. Add a method to convert between metric and imperial units of height.
