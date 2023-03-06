@@ -29,27 +29,26 @@ This app can use the fact that 1.0 miles contains 1609.34 metres
 ## UML Design
 ### Activity Diagram
 
-# Start
+Start
+-> Display description of the app
 
-# -> Display description of the app
+-> Prompt user to select the unit to convert from
 
-# -> Prompt user to select the unit to convert from
+-> Get a valid unit from the user
 
-# -> Get a valid unit from the user
+-> Prompt the user to select the unit to convert to
 
-# -> Prompt the user to select the unit to convert to
+-> Get a valid unit from the user
 
-# -> Get a valid unit from the user
+-> Prompt the user to enter the distance in the selected unit
 
-# -> Prompt the user to enter the distance in the selected unit
+-> Get distance from the user
 
-# -> Get distance from the user
+-> Convert the distance to the selected unit
 
-# -> Convert the distance to the selected unit
+-> Display the converted distance
 
-# -> Display the converted distance
-
-# End
+End
 
 ### Class Diagram
 *The student should add a Class diagram of their completed App01 here*
