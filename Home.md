@@ -30,6 +30,7 @@ This app can use the fact that 1.0 miles contains 1609.34 metres
 ### Activity Diagram
 
 Start
+
 -> Display description of the app
 
 -> Prompt user to select the unit to convert from
