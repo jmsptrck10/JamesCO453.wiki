@@ -81,33 +81,32 @@ Start -> OutputHeading() -> ChooseUnits() -> InputWeight(unitChoice) -> InputHei
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 03 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 04 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 05 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 06 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 07 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 08 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 09 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 10 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 11 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 12 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 13 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 14 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 15 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 16 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 17 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 18 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 19 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 20 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 21 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 22 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 23 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 24 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 01 | Underweight min | height = 1.625, weight = 45 | BMI = 17 |  |  |
+| 02 | Underweight max | height = 1.625, weight = 46.0 | BMI = 18 |  |  |
+| 03 | Underweight min | height = 1.630, weight = 45. | BMI = 17 |  |  |
+| 04 | Underweight max | height = 1.640, weight = 47.1 | BMI = 18 |  |  |
+| 05 | Underweight min | height = 1.650, weight = 45.5 | BMI = 17 |  |  |
+| 06 | Underweight max | height = 1.660, weight = 47.1 | BMI = 18 |  |  |
+| 07 | Underweight min | height = 1.670, weight = 45.5 | BMI = 17 |  |  |
+| 08 | Underweight max | height = 1.680, weight = 47.1 | BMI = 18 |  |  |
+| 09 | Underweight min | height = 1.690, weight = 45.5 | BMI = 17 |  |  |
+| 10 | Underweight max | height = 1.7, weight = 47.1 | BMI = 18 |  |  |
+| 11 | Underweight min | height = 1.710, weight = 45.5 | BMI = 17 |  |  |
+| 12 | Underweight max | height = 1.720, weight = 47.1 | BMI = 18 |  |  |
+| 13 | Underweight min | height = 1.730, weight = 45.5 | BMI = 17 |  |  |
+| 14 | Underweight max | height = 1.740, weight = 47.1 | BMI = 18 |  |  |
+| 15 | Underweight min | height = 1.750, weight = 45.5 | BMI = 17 |  |  |
+| 16 | Underweight max | height = 1.760, weight = 47.1 | BMI = 18 |  |  |
+| 17 | Underweight min | height = 1.770, weight = 45.5 | BMI = 17 |  |  |
+| 18 | Underweight max | height = 1.780, weight = 47.1 | BMI = 18 |  |  |
+| 19 | Underweight min | height = 1.790, weight = 45.5 | BMI = 17 |  |  |
+| 20 | Underweight max | height = 1.800, weight = 47.1 | BMI = 18 |  |  |
+| 21 | Underweight min | height = 1.810, weight = 45.5 | BMI = 17 |  |  |
+| 22 | Underweight max | height = 1.820, weight = 47.1 | BMI = 18 |  |  |
+| 23 | Underweight min | height = 1.830, weight = 45.5 | BMI = 17 |  |  |
+| 24 | Underweight max | height = 1.840, weight = 47.1 | BMI = 18 |  |  |
 
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
-*Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
+
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
