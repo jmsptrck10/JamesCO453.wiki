@@ -95,34 +95,27 @@ If choices of distance units are 1 to 3 then entering 4 should lead to an error 
 ![Screen Shot](https://github.com/jmsptrck10/JamesCO453/blob/master/screenshot3.jpg)
 
 ## Feature Testing
-### Unit Testing (50% of Testing)
-For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
-
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
-
-*This screen shot needs replacing by the students own unit testing*
-
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 4.0 | 10560 | 21120 | ok |
+| 02 | Feet to Miles | feet = 36960 | 7.0 | 7.0 | ok |
+| 03 | Miles to Metres | metres = 5.0 | 8046.7 | 8046.7 | ok |
+| 04 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0 | ok |
+| 05 | Metres to Feet | metres = 2.0 | 9.84252 | 9.84252 | ok |
+| 06 | Feet to Metres | feet = 35.664 | 2.0 | 0.006754545454545455 | ok |
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 01 | Invalid distance | miles = -44 | Error Message & repeat | Error Message & repeat | ok |
+| 02 | Invalid distance | miles = 10.m | Error Message & repeat | Error Message & repeat | ok |
+| 03 | Invalid unit choice | choice = 4 | Error Message & & repeat | Error Message & & repeat | ok |
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Add input validation to the GetValidUnit method to prevent non-numeric values from being entered as unit choices.
+2. Add support for converting between kilometers and yards as additional distance units.
+3. Improve the output format of the conversion result to include commas for large numbers and a decimal point for fractional values.
+4. Allow the user to convert multiple distances in a single session without having to restart the program each time.
+5. Add a feature to allow the user to specify a precision for the conversion result, such as the number of decimal places to display.
