@@ -1,4 +1,5 @@
 # App01: Distance Converter
+By: James Patrick Arellano
 ## Description
 T
 his app is a distance converter that allows the user to convert a distance between miles, feet and metres, using appropriate conversion factors.
