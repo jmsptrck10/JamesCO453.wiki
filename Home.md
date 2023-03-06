@@ -28,8 +28,28 @@ This app can use the fact that 1.0 miles contains 1609.34 metres
 
 ## UML Design
 ### Activity Diagram
-*The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
-![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
+## Start
+
+##-> Display description of the app
+
+##-> Prompt user to select the unit to convert from
+
+##-> Get valid unit from user
+
+##-> Prompt user to select the unit to convert to
+
+##-> Get valid unit from user
+
+##-> Prompt user to enter the distance in the selected unit
+
+##-> Get distance from user
+
+##-> Convert the distance to the selected unit
+
+##-> Display the converted distance
+
+##End
+
 ### Class Diagram
 *The student should add a Class diagram of their completed App01 here*
 
