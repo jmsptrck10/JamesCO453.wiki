@@ -51,7 +51,34 @@ Start
 End
 
 ### Class Diagram
-*The student should add a Class diagram of their completed App01 here*
+  +------------------------------------+
+  |           DistanceConverter        |
+  +------------------------------------+
+  | - MILES_TO_FEET: double             |
+  | - MILES_TO_METRES: double           |
+  | - FEET_TO_METRES: double            |
+  | - METRES_TO_FEET: double            |
+  | - fromUnit: DistanceUnits           |
+  | - toUnit: DistanceUnits             |
+  | - fromDistance: double              |
+  | - toDistance: double                |
+  +------------------------------------+
+  | + DistanceConverter()              |
+  | + Run()                            |
+  | + GetValidUnit(): DistanceUnits    |
+  | + ConvertDistance()                |
+  | + GetConversionFactor(): double    |
+  | + PrintConversion()                |
+  +------------------------------------+
+
+  +------------------------------------+
+  |         DistanceUnits              |
+  +------------------------------------+
+  | Miles                              |
+  | Feet                               |
+  | Metres                             |
+  +------------------------------------+
+
 
 ## Required Screen Shots
 ### Screen Shot 1 
