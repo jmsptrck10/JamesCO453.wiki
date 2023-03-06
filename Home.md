@@ -51,34 +51,25 @@ Start
 End
 
 ### Class Diagram
-  +------------------------------------+
-  |           DistanceConverter        |
-  +------------------------------------+
-  | - MILES_TO_FEET: double             |
-  | - MILES_TO_METRES: double           |
-  | - FEET_TO_METRES: double            |
-  | - METRES_TO_FEET: double            |
-  | - fromUnit: DistanceUnits           |
-  | - toUnit: DistanceUnits             |
-  | - fromDistance: double              |
-  | - toDistance: double                |
-  +------------------------------------+
-  | + DistanceConverter()              |
-  | + Run()                            |
-  | + GetValidUnit(): DistanceUnits    |
-  | + ConvertDistance()                |
-  | + GetConversionFactor(): double    |
-  | + PrintConversion()                |
-  +------------------------------------+
-
-  +------------------------------------+
-  |         DistanceUnits              |
-  +------------------------------------+
-  | Miles                              |
-  | Feet                               |
-  | Metres                             |
-  +------------------------------------+
-
++--------------------------------+
+|       DistanceConverter        |
++--------------------------------+
+| - MILES_TO_FEET: double        |
+| - MILES_TO_METRES: double      |
+| - FEET_TO_METRES: double       |
+| - METRES_TO_FEET: double       |
+| - fromUnit: DistanceUnits      |
+| - toUnit: DistanceUnits        |
+| - fromDistance: double         |
+| - toDistance: double           |
++--------------------------------+
+| + DistanceConverter()          |
+| + Run(): void                  |
+| + GetValidUnit(): DistanceUnits|
+| + ConvertDistance(): void      |
+| + GetConversionFactor(): double|
+| + PrintConversion(): void      |
++--------------------------------+
 
 ## Required Screen Shots
 ### Screen Shot 1 
