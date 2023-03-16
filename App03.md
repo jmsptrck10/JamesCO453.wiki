@@ -40,9 +40,9 @@ The first version of this application will allow a tutor to enter a single mark 
 | Input Student Marks |
 ↓
 | (10 Marks Entered or "end") |
-↓
-| Invalid Input |Add Student Record |
-| or End Loop | to List |
+↓                
+| Invalid Input | 
+| Add Student Marks to List |
 ↓
 | Output All Student Marks |
 ↓
