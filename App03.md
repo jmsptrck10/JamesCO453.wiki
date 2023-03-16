@@ -36,7 +36,8 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
 
-### Results of Unit Testing
+### Testing
+## Valid Black Box
 
 Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments
 -- | -- | -- | -- | -- | --
