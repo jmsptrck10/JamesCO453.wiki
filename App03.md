@@ -9,9 +9,6 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Advanced Features
 4. Calculate and display the mean mark, the minimum mark and the maximum mark
 5. Calculate and display a grade profile (the percentage of students obtaining each grade)     
-## Outstanding Features
-6. A Mobile phone version of the App which can save, open and edit the student and their marks
-7. Add code to display the student grades as a pie chart.
 
 | Mark Range | Grade | Classification |
 | :----: | :----: | ---- |
@@ -21,10 +18,111 @@ The first version of this application will allow a tutor to enter a single mark 
 | 40-49 | D | Third Class |
 | 0-39 | F | Fail |
 ## Design
-### UML: Activity Diagram
-*to be inserted by the student*
-### UML: Class Diagram 
-*to be inserted by the student*
+### Activity Diagram
+                         +----------------+
+                         | Start Program  |
+                         +----------------+
+                                 |
+                                 |
+                                 v
+                         +----------------+
+                         | Output Heading |
+                         +----------------+
+                                 |
+                                 |
+                                 v
+                        +----------------+
+                        |   User Input   |
+                        +----------------+
+                                 |
+                                 |
+                        +---------------+
+                        |Validating User|
+                        +---------------+
+                                 |
+                         (Input is Valid?)
+                                 |
+                       +---------+----------+
+                        | Yes, Continue     |
+                        | to Options Menu   |
+                       +---------+----------+
+                                 |
+                                 |
+                          +---------+----------+
+                          | No, Show Error     |
+                          |  and Try Again     |
+                          +---------+----------+
+                                    |
+                                    |
+                       +---------------+---------------+
+                       |   User Selects Option           |
+                       +---------------+---------------+
+                                    |
+                                    |
+                      +-----------------+---------------+
+                      |   Input Student Marks            |
+                      +-----------------+---------------+
+                                    |
+                          (10 Marks Entered or "end")
+                                    |
+                         +--------------+----------------+
+                         |Invalid Input |Add Student Record|
+                         | or End Loop  |  to List         |
+                         +--------------+----------------+
+                                    |
+                                    |
+                      +-----------------+---------------+
+                      |  Output All Student Marks         |
+                      +-----------------+---------------+
+                                    |
+                                    |
+                      +-----------------+---------------+
+                      | Calculate and Output Statistics   |
+                      +-----------------+---------------+
+                                    |
+                                    |
+                      +-----------------+---------------+
+                      | Output Grade Profile              |
+                      +-----------------+---------------+
+                                    |
+                                    |
+                      +----------------+
+                      |   End Program  |
+                      +----------------+
+
+
+
+### Class Diagram 
+
++----------------+
+|  StudentGrades |
++----------------+
+| - MinMark: int  |
+| - MaxMark: int  |
+| - students: List<(string, int, Grades)> |
++----------------+
+| + Run(): void   |
+| - ReadOption(): int |
+| - InputMarks(): void |
+| - OutputMarks(): void |
+| - OutputStats(): void |
+| + GetGrade(mark: int): Grades |
+| + GetGradeDescription(grade: Grades): string |
+| + GetGradeSymbol(grade: Grades): string |
++------------------+
+
++--------+
+| Grades |
++--------+
+| - grade: int |
++--------+
+| + A: Grades |
+| + B: Grades |
+| + C: Grades |
+| + D: Grades |
+| + F: Grades |
++--------+
+
 
 ## Testing
 ## Console Screen Shots
