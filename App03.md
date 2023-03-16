@@ -19,109 +19,98 @@ The first version of this application will allow a tutor to enter a single mark 
 | 0-39 | F | Fail |
 ## Design
 ### Activity Diagram
-                         +----------------+
-                         | Start Program  |
-                         +----------------+
-                                 |
-                                 |
-                                 v
-                         +----------------+
-                         | Output Heading |
-                         +----------------+
-                                 |
-                                 |
-                                 v
-                        +----------------+
-                        |   User Input   |
-                        +----------------+
-                                 |
-                                 |
-                        +---------------+
-                        |Validating User|
-                        +---------------+
-                                 |
-                         (Input is Valid?)
-                                 |
-                       +---------+----------+
-                        | Yes, Continue     |
-                        | to Options Menu   |
-                       +---------+----------+
-                                 |
-                                 |
-                          +---------+----------+
-                          | No, Show Error     |
-                          |  and Try Again     |
-                          +---------+----------+
-                                    |
-                                    |
-                       +---------------+---------------+
-                       |   User Selects Option           |
-                       +---------------+---------------+
-                                    |
-                                    |
-                      +-----------------+---------------+
-                      |   Input Student Marks            |
-                      +-----------------+---------------+
-                                    |
-                          (10 Marks Entered or "end")
-                                    |
-                         +--------------+----------------+
-                         |Invalid Input |Add Student Record|
-                         | or End Loop  |  to List         |
-                         +--------------+----------------+
-                                    |
-                                    |
-                      +-----------------+---------------+
-                      |  Output All Student Marks         |
-                      +-----------------+---------------+
-                                    |
-                                    |
-                      +-----------------+---------------+
-                      | Calculate and Output Statistics   |
-                      +-----------------+---------------+
-                                    |
-                                    |
-                      +-----------------+---------------+
-                      | Output Grade Profile              |
-                      +-----------------+---------------+
-                                    |
-                                    |
-                      +----------------+
-                      |   End Program  |
-                      +----------------+
+                         
+| Start Program  |
+--|                         
+↓
+| Output Heading |
+--|
+↓
+|   User Input   |
+--|
+ |
+
+|Validating User|
+--|
+
+ |
+(Input is Valid?)
+ |
+
+| Yes, Continue     |
+--|
+| to Options Menu   |
+--|
+ |
+ |
+
+ | No, Show Error     |
+--|
+ |  and Try Again     |
+--|
+ |
+
+|   User Selects Option           |
+--|
+ |
+ |
+
+|   Input Student Marks            |
+--|
+ |
+ (10 Marks Entered or "end")
+ |
+
+|Invalid Input |Add Student Record|
+| or End Loop  |  to List         |
+--|
+ |
+ |
+
+|  Output All Student Marks         |
+--|
+ |
+ |
+
+| Calculate and Output Statistics   |
+--|
+ |
+ |
+
+| Output Grade Profile              |
+--|
+ |
+
+|   End Program  |
+--|
+
 
 
 
 ### Class Diagram 
 
-+----------------+
-|  StudentGrades |
-+----------------+
-| - MinMark: int  |
-| - MaxMark: int  |
-| - students: List<(string, int, Grades)> |
-+----------------+
-| + Run(): void   |
-| - ReadOption(): int |
-| - InputMarks(): void |
-| - OutputMarks(): void |
-| - OutputStats(): void |
-| + GetGrade(mark: int): Grades |
-| + GetGradeDescription(grade: Grades): string |
-| + GetGradeSymbol(grade: Grades): string |
-+------------------+
+                   
+| StudentGrades  |                   
+--|                
+| constructor |                   
+| +Run()          |                   
+| -students       |                   
+| -MinMark        |                   
+| -MaxMark        |                   
+| -ReadOption()   |
+| -InputMarks()   |
+| -OutputMarks()  |
+| -OutputStats()  |
+| -OutputGradeProfile() |
 
-+--------+
+
+
 | Grades |
-+--------+
-| - grade: int |
-+--------+
-| + A: Grades |
-| + B: Grades |
-| + C: Grades |
-| + D: Grades |
-| + F: Grades |
-+--------+
+--|
+| enumeration |
+| +GetGrade() |
+| +GetGradeSymbol() |
+| +GetGradeDescr() |
 
 
 ## Testing
