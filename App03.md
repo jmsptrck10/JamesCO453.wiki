@@ -54,7 +54,7 @@ The first version of this application will allow a tutor to enter a single mark 
 
 Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments
 -- | -- | -- | -- | -- | --
-01 | Add valid marks | 55, 65, 75, 85, 95, 45, 35, 25, 15, 5 | true | true | ok
+01 | Add valid marks | 45, 34, 78, 76, 45, 76, 34, 56, 34, 56 | true | true | ok
 02 | Output all student marks | 2 | Displayed student's no. , mark, and grade | Displayed student's name, mark, and grade | ok
 03 | Output stats | 3 | Displayed max, min, mean, and grade profile | Displayed max, min, mean, and grade profile | ok
 04 | Output grade profile | 4 | Displayed the number and percentage of students in each grade boundary | Displayed the number and percentage of students in each grade boundary | ok
