@@ -26,24 +26,23 @@ The first version of this application will allow a tutor to enter a single mark 
 ### UML: Class Diagram 
 *to be inserted by the student*
 
-### Testing
+## Testing
 ## Console Screen Shots
-
-# Console Main Menu
+### Console Main Menu
 ![App03MainMenu](https://github.com/jmsptrck10/JamesCO453/blob/master/Main%20Menu%201.jpg)
-# Student Grade Calculator Menu
+### Student Grade Calculator Menu
 ![App03SGC](https://github.com/jmsptrck10/JamesCO453/blob/master/SGC%20Menu%202.jpg)
-# Input Marks
+### Input Marks
 ![App03InputMarks](https://github.com/jmsptrck10/JamesCO453/blob/master/Input%20Marks%203.jpg)
-# Output Marks
+### Output Marks
 ![App03OM](https://github.com/jmsptrck10/JamesCO453/blob/master/Output%20Marks%204.jpg)
-# Output Stats
+### Output Stats
 ![App03OS](https://github.com/jmsptrck10/JamesCO453/blob/master/Output%20Stats%205.jpg)
-# Output Grade Profile
+### Output Grade Profile
 ![App03OGP](https://github.com/jmsptrck10/JamesCO453/blob/master/Output%20Grade%20Profile%206.jpg)
-# Exit
+### Exit
 ![App03E](https://github.com/jmsptrck10/JamesCO453/blob/master/Exit%207.jpg)
-# Invalid Input
+### Invalid Input
 ![App03II](https://github.com/jmsptrck10/JamesCO453/blob/master/Invalid%20(7).jpg)
 
 ![App03](https://github.com/jmsptrck10/JamesCO453/blob/master/Invalid%20(words).jpg)
@@ -51,7 +50,7 @@ The first version of this application will allow a tutor to enter a single mark 
 ![App03](https://github.com/jmsptrck10/JamesCO453/blob/master/Invalid%20Input%20Marks.jpg)
 
 ## Black Box
-# Valid Black Box
+### Valid Black Box
 
 Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments
 -- | -- | -- | -- | -- | --
@@ -60,15 +59,15 @@ Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comme
 03 | Output stats | 3 | Displayed max, min, mean, and grade profile | Displayed max, min, mean, and grade profile | ok
 04 | Output grade profile | 4 | Displayed the number and percentage of students in each grade boundary | Displayed the number and percentage of students in each grade boundary | ok
 
-# Invalid Black Box
+### Invalid Black Box
 
 Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments
 -- | -- | -- | -- | -- | --
-05 |  |  | true | true | ok
-06 |  | 2 |  |  | ok
-07 |  | 3 |  |  | ok
-08 |  | 4 |  |  | ok
-09 |  | 4 |  |  | ok
+05 | Invalid Option | 6 | Invalid option "6", please try again. | Invalid option "6", please try again. | ok
+06 | Invalid Input Marks | Input Marks | Error: 'Input Marks' is not a number, please try again. | Error: 'Input Marks' is not a number, please try again. | ok
+07 | Invalid Input Marks | A | Error: invalid mark 'A', please try again. | Error: invalid mark 'A', please try again. | ok
+08 | Invalid Input Marks | -23 | Error: invalid mark '-23', please try again. | Error: invalid mark '-23', please try again. | ok
+09 | Invalid Input Marks | First Class | Error: invalid mark 'First Class', please try again. | Error: invalid mark 'First Class', please try again. | ok
 
 
 
