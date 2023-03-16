@@ -13,10 +13,6 @@ The first version of this application will allow a tutor to enter a single mark 
 6. A Mobile phone version of the App which can save, open and edit the student and their marks
 7. Add code to display the student grades as a pie chart.
 
-[Adding Student Marks in a Web Page](https://www.youtube.com/watch?v=c5IdbdZGIbg&ab_channel=DerekPeacock)     
-
-[Adding a Google Chart to the Web Version](https://github.com/BNU-CO453/ConsoleApps15/wiki/Adding-Google-Charts)
-
 | Mark Range | Grade | Classification |
 | :----: | :----: | ---- |
 | 70-100 | A | First Class |
@@ -31,10 +27,28 @@ The first version of this application will allow a tutor to enter a single mark 
 *to be inserted by the student*
 ## Testing
 
-### Console Screen Shot
-*Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
+### Console Screen Shots
 
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
+## Console Main Menu
+![App03MainMenu](https://github.com/jmsptrck10/JamesCO453/blob/master/Main%20Menu%201.jpg)
+## Student Grade Calculator Menu
+![App03SGC](https://github.com/jmsptrck10/JamesCO453/blob/master/SGC%20Menu%202.jpg)
+## Input Marks
+![App03InputMarks](https://github.com/jmsptrck10/JamesCO453/blob/master/Input%20Marks%203.jpg)
+## Output Marks
+![App03OM](https://github.com/jmsptrck10/JamesCO453/blob/master/Output%20Marks%204.jpg)
+## Output Stats
+![App03OS](https://github.com/jmsptrck10/JamesCO453/blob/master/Output%20Stats%205.jpg)
+## Output Grade Profile
+![App03OGP](https://github.com/jmsptrck10/JamesCO453/blob/master/Output%20Grade%20Profile%206.jpg)
+## Exit
+![App03E](https://github.com/jmsptrck10/JamesCO453/blob/master/Exit%207.jpg)
+## Invalid Input
+![App03II](https://github.com/jmsptrck10/JamesCO453/blob/master/Invalid%20(7).jpg)
+
+![App03](https://github.com/jmsptrck10/JamesCO453/blob/master/Invalid%20(words).jpg)
+
+![App03](https://github.com/jmsptrck10/JamesCO453/blob/master/Invalid%20Input%20Marks.jpg)
 
 ### Testing
 ## Valid Black Box
