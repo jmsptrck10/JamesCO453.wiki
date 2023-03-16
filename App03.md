@@ -24,65 +24,34 @@ The first version of this application will allow a tutor to enter a single mark 
 --|                         
 ↓
 | Output Heading |
---|
 ↓
-|   User Input   |
---|
- |
+| User Input |
+↓
+| Validating User |
+↓
+| (Input is Valid?) |
+↓
+| Yes, Continue to Options Menu |
+↓
+| No, Show Error and Try Again |
+↓
+| User Selects Option |
+↓
+| Input Student Marks |
+↓
+| (10 Marks Entered or "end") |
+↓
+| Invalid Input |Add Student Record |
+| or End Loop | to List |
+↓
+| Output All Student Marks |
+↓
+| Calculate and Output Statistics |
+↓
+| Output Grade Profile |
+↓
+| End Program |
 
-|Validating User|
---|
-
- |
-(Input is Valid?)
- |
-
-| Yes, Continue     |
---|
-| to Options Menu   |
---|
- |
- |
-
- | No, Show Error     |
---|
- |  and Try Again     |
---|
- |
-
-|   User Selects Option           |
---|
- |
- |
-
-|   Input Student Marks            |
---|
- |
- (10 Marks Entered or "end")
- |
-
-|Invalid Input |Add Student Record|
-| or End Loop  |  to List         |
---|
- |
- |
-
-|  Output All Student Marks         |
---|
- |
- |
-
-| Calculate and Output Statistics   |
---|
- |
- |
-
-| Output Grade Profile              |
---|
- |
-
-|   End Program  |
---|
 
 
 
