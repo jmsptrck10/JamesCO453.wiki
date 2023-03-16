@@ -25,40 +25,51 @@ The first version of this application will allow a tutor to enter a single mark 
 *to be inserted by the student*
 ### UML: Class Diagram 
 *to be inserted by the student*
-## Testing
 
-### Console Screen Shots
+### Testing
+## Console Screen Shots
 
-## Console Main Menu
+# Console Main Menu
 ![App03MainMenu](https://github.com/jmsptrck10/JamesCO453/blob/master/Main%20Menu%201.jpg)
-## Student Grade Calculator Menu
+# Student Grade Calculator Menu
 ![App03SGC](https://github.com/jmsptrck10/JamesCO453/blob/master/SGC%20Menu%202.jpg)
-## Input Marks
+# Input Marks
 ![App03InputMarks](https://github.com/jmsptrck10/JamesCO453/blob/master/Input%20Marks%203.jpg)
-## Output Marks
+# Output Marks
 ![App03OM](https://github.com/jmsptrck10/JamesCO453/blob/master/Output%20Marks%204.jpg)
-## Output Stats
+# Output Stats
 ![App03OS](https://github.com/jmsptrck10/JamesCO453/blob/master/Output%20Stats%205.jpg)
-## Output Grade Profile
+# Output Grade Profile
 ![App03OGP](https://github.com/jmsptrck10/JamesCO453/blob/master/Output%20Grade%20Profile%206.jpg)
-## Exit
+# Exit
 ![App03E](https://github.com/jmsptrck10/JamesCO453/blob/master/Exit%207.jpg)
-## Invalid Input
+# Invalid Input
 ![App03II](https://github.com/jmsptrck10/JamesCO453/blob/master/Invalid%20(7).jpg)
 
 ![App03](https://github.com/jmsptrck10/JamesCO453/blob/master/Invalid%20(words).jpg)
 
 ![App03](https://github.com/jmsptrck10/JamesCO453/blob/master/Invalid%20Input%20Marks.jpg)
 
-### Testing
-## Valid Black Box
+## Black Box
+# Valid Black Box
 
 Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments
 -- | -- | -- | -- | -- | --
 01 | Add valid marks | 55, 65, 75, 85, 95, 45, 35, 25, 15, 5 | true | true | ok
-02 | Output all student marks | None | Displayed student's name, mark, and grade | Displayed student's name, mark, and grade | ok
-03 | Output stats | None | Displayed max, min, mean, and grade profile | Displayed max, min, mean, and grade profile | ok
-04 | Output grade profile | None | Displayed the number and percentage of students in each grade boundary | Displayed the number and percentage of students in each grade boundary | ok
+02 | Output all student marks | 2 | Displayed student's no. , mark, and grade | Displayed student's name, mark, and grade | ok
+03 | Output stats | 3 | Displayed max, min, mean, and grade profile | Displayed max, min, mean, and grade profile | ok
+04 | Output grade profile | 4 | Displayed the number and percentage of students in each grade boundary | Displayed the number and percentage of students in each grade boundary | ok
+
+# Invalid Black Box
+
+Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments
+-- | -- | -- | -- | -- | --
+05 |  |  | true | true | ok
+06 |  | 2 |  |  | ok
+07 |  | 3 |  |  | ok
+08 |  | 4 |  |  | ok
+09 |  | 4 |  |  | ok
+
 
 
 ## Evaluation
