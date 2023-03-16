@@ -72,9 +72,8 @@ Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comme
 
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Allow the user to enter the minimum and maximum marks when running the program.
+2. Add a feature to save the entered data to a file.
+3. Implement a feature to import data from a file.
+4. Allow the user to search for a specific student's grade using their name.
+5. Add a feature to generate a report that lists the students who achieved each grade.
