@@ -37,7 +37,15 @@ The first version of this application will allow a tutor to enter a single mark 
 ![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
 
 ### Results of Unit Testing
-*Unit testing screen shot to be inserted by the student*
+
+Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments
+-- | -- | -- | -- | -- | --
+01 | Add valid marks | 55, 65, 75, 85, 95, 45, 35, 25, 15, 5 | true | true | ok
+02 | Output all student marks | None | Displayed student's name, mark, and grade | Displayed student's name, mark, and grade | ok
+03 | Output stats | None | Displayed max, min, mean, and grade profile | Displayed max, min, mean, and grade profile | ok
+04 | Output grade profile | None | Displayed the number and percentage of students in each grade boundary | Displayed the number and percentage of students in each grade boundary | ok
+
+
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
