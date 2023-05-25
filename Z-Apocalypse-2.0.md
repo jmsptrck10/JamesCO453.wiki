@@ -113,13 +113,13 @@ Post conditions: The player can fire multiple projectiles at once.
 |--------|---------|-------------------------------------------------------------------|-------------------------------------------------------------------|---------|
 | Zombie | spawn   | Generates zombies in the environment randomly                     | Generates zombies in the environment randomly                    | ok      |
 | Zombie | movemnt | The spawned zombies will move forwards to the main character      | The spawned zombies will move forwards to the main character      | ok      |
-| Zombie | health  | The zombies will die and disappear if collided with 2 projectiles | The zombies will die and disappear if collided with 2 projectiles | ok      |
+| Zombie | health  | The zombies will die and disappear if collided with 10 projectiles | The zombies will die and disappear if collided with 10 projectiles | ok      |
 
 ## Black Box Tests on Player's health bar
 
 | Test              | Data   | Expected Result                                                   | Actual Result                                                   | Comment |
 |-------------------|--------|-------------------------------------------------------------------|-------------------------------------------------------------------|---------|
-| Player's health bar| health | The player will lose health and die if collided with a zombie six times | The player will lose health and die if collided with a zombie six times | ok |
+| Player's health bar| health | The player will lose health and die if collided with a zombie six times | The player will lose health and die if collided with a zombie 7 times | ok |
 
 ## Black Box Tests on Upgrade button
 
