@@ -1,22 +1,42 @@
 # Game Description
-This app will create a 2D game called "Z Apocalypse" using the MonoGame framework. The game is set in a post-apocalyptic world infested with zombies, and the player's mission is to survive as long as possible while fighting off the undead. The player controls a character armed with a gun and must navigate through the environment, avoiding obstacles and shooting zombies. The game features various levels, with increasing difficulty over time.
+This app will a create a simple 2D game similar to PacMan where the player moves a character around the screen eating, picking up or shooting some item, whilst other actors (objects that also move around) hinder or get in the way of the player's character completing their mission.    
 
-# Specific Game Features
-* Player Control: The player can move the character using arrow keys or WASD keys to navigate in the game world.
-* Zombie Spawning: Zombies will spawn randomly from different positions on the screen and move towards the player.
-* Projectile Shooting: The player can shoot projectiles (bullets) from their gun to eliminate zombies. The bullets will travel in a straight line and destroy zombies upon collision.
-* Scoreboard: The game displays a scoreboard that keeps track of the player's score, which increases with each zombie kill.
-* Health Bar: The player has a health bar that decreases when hit by zombies. If the health reaches zero, the player loses the game.
-* Upgrade System: There is an upgrade button that allows the player to upgrade their weapon by spending accumulated cash from zombie kills. The weapon can be upgraded multiple times, increasing the number of projectiles fired per shot.
-* Level Progression: The game features different levels that increase in difficulty over time. Each level lasts for a specific duration, and the game advances to the next level automatically.
-* Win/Lose Condition: If the player survives until the end of the final level, a "Congratulations, You Win!" message is displayed. If the player's health reaches zero before completing all levels, a "You Lose" message with the survival time is shown.
-* Background Sound Music: The game includes background music that plays throughout the gameplay.
-* Sound Effects: The game has sound effects for zombie spawns, zombie deaths, gunshots, and player getting hit.
-* Obstacles: The game includes fixed objects such as walls and trees that act as obstacles for both the player and zombies. They prevent characters from passing through.
-* Animated Zombies: The zombie characters have simple animations to make their movement appear more realistic.
-* Projectile-Obstacle Interaction: Projectiles cannot pass through obstacles. If a projectile collides with an obstacle, it will be destroyed.
-* Projectile-Zombie Interaction: Projectiles can kill zombies upon collision. If a projectile hits a zombie, the zombie's health decreases, and it will be destroyed when the health reaches zero.
-* Upgrade Button Disappearance: After reaching the maximum weapon upgrade level, the upgrade button disappears from the game screen.
+The app can be developed using C# and [MonoGame](https://www.monogame.net/) for any suitable platform such as Mobile Phone, Tablet, Games Console or Desktop using IOS, Android, Windows, Linux, PS4, XBox.  This video [The Best Games Made with MonoGame](https://www.youtube.com/watch?v=0S8pixXWqD0&ab_channel=AskGamedev) is a good introduction to the history of MonoGame.
+
+If you are working on a Mac with IOS please watch the first 7 minutes of [Getting Started with MonoGame using Visual Studio for Mac](https://www.youtube.com/watch?v=Hxo9A0-qcVo&ab_channel=TheDarksideofMonoGame)
+
+[Please watch the following YouTube Video Series over the Easter Break](https://github.com/BNU-CO453/ConsoleApps15/wiki/Introduction-to-MonoGame)     
+
+Take a copy if this wiki page and come back from Easter with a selected game outline including a general description of the game and a list of specific features that match the original user requirements.   
+
+You can start the game from scratch with a new MonogGame project (see the videos for week 9) or take a copy of this       
+[App05 MonoGame Template created by Derek and Andrei by clicking on the **Use this Template** Button](https://github.com/BNU-CO453/App05MonoGame) or     
+[App05 MonoGame Template for Mac IOS](https://github.com/BNU-CO453/MacApp05Game)      
+[Blank MonoGame using OpenGL for Mac and Windows](https://github.com/BNU-CO453/MonoGameOpenGL.git)
+   
+![MonoGame](https://github.com/rayansyed95/CO453-Rayansyed/blob/master/ConsoleAppProject/Images/Zcs%20(1).jpg)
+# General Game Requirements
+*The student must remove these general features and replace them with a specific game summary and list of proposed specific game features to gain the marks.  The deadline is Week 11*
+
+The game must be based on an Object-Oriented approach using at least three classes and containing the following basic general features.  You can use other languages such as Java or Python.
+
+## Basic Features
+1. The player can move a character around the screen to accomplish some objective.
+2. Other moving objects/characters will try to stop the player accomplishing their objective.
+3. As the player proceeds their score can be increased by certain acts.
+4. As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
+5. There should be graphical setting or background for the game.
+
+## Advanced Features
+6. The game contains fixed objects such as walls, trees, rocks.
+7. The game should contain collision detection between the player object and other objects
+8. Some of the moving characters are animated.
+9. The game contains projectiles
+10. The game can spawn enemies
+
+## Outstanding Features
+11. The game contains sound effects and music
+12. The game demonstrates outstanding game play
 
 # Game Analysis & Design
 ## Game Use Case Diagram 
@@ -92,16 +112,16 @@ Post conditions: The player can fire multiple projectiles at once.
 |-----------|-------|------------------------------------------------------------------------------|----------------------------------------------------------------------------|---------|
 | Scoreboard| score | Display score based on player's zombie kills on the top right of the screen   | Display score based on player's zombie kills on the top right of the screen | ok      |
 | Scoreboard| cash  | Display cash accumulated every zombie kill on the top right of the screen     | Display cash accumulated every zombie kill on the top right of the screen  | ok      |
-| Scoreboard| level | Display current level which changes every 60 seconds                          | Display current level which changes every 80 seconds                       | ok      |
+| Scoreboard| level | Display current level which changes every 80 seconds                          | Display current level which changes every 80 seconds                       | ok      |
 
 ## Black Box Tests on Main Character
 
 | Test           | Data      | Expected Result                                                  | Actual Result                                                  | Comment |
 |----------------|-----------|------------------------------------------------------------------|------------------------------------------------------------------|---------|
-| Main Character | move up   | The character moves north using the up arrow key                 | The character moves north using the up arrow key                | ok      |
-| Main Character | move down | The character moves south using the down arrow key               | The character moves south using the down arrow key              | ok      |
-| Main Character | move left | The character moves west using the left arrow key                | The character moves west using the left arrow key               | ok      |
-| Main Character | move right| The character moves east using the right arrow key               | The character moves east using the right arrow key              | ok      |
+| Main Character | move up   | The character moves north using the (W) key                 | The character moves north using the (W) key                | ok      |
+| Main Character | move down | The character moves south using the (S) key               | The character moves south using the (S) key              | ok      |
+| Main Character | move left | The character moves west using the (A) key                | The character moves west using the (A) key               | ok      |
+| Main Character | move right| The character moves east using the (D) key               | The character moves east using the (D) key              | ok      |
 | Main Character | face up   | The character faces north when the mouse cursor is dragged up    | The character faces north when the mouse cursor is dragged up   | ok      |
 | Main Character| face down | The character faces south when the mouse cursor is dragged down  | The character faces south when the mouse cursor is dragged down | ok      |
 | Main Character | face left| The character faces west when the mouse cursor is dragged left   | The character faces west when the mouse cursor is dragged left  | ok      |
@@ -119,7 +139,7 @@ Post conditions: The player can fire multiple projectiles at once.
 
 | Test              | Data   | Expected Result                                                   | Actual Result                                                   | Comment |
 |-------------------|--------|-------------------------------------------------------------------|-------------------------------------------------------------------|---------|
-| Player's health bar| health | The player will lose health and die if collided with a zombie six times | The player will lose health and die if collided with a zombie 7 times | ok |
+| Player's health bar| health | The player will lose health and die if collided with a zombie 7 times | The player will lose health and die if collided with a zombie 7 times | ok |
 
 ## Black Box Tests on Upgrade button
 
@@ -132,9 +152,9 @@ Post conditions: The player can fire multiple projectiles at once.
 
 | Test           | Data                   | Expected Result                                    | Actual Result                                    | Comment |
 |----------------|------------------------|----------------------------------------------------|--------------------------------------------------|---------|
-| Gun projectile | Gun projectile         | The main character shoots 4 bullets in one line towards      | The main character shoots 4 bullets in one line towards    | ok      |
-| Gun projectile | Gun projectile upgrade 1| After the upgrade, the main character shoots 4 bullets each in 2 lines towards | After the upgrade, the main character shoots 4 bullets each in 2 lines towards | ok      |
-| Gun projectile | Gun projectile upgrade 2| After the second upgrade, the main character shoots 4 bullets each in 3 lines towards | After the second upgrade, the main character shoots 4 bullets each in 3 lines towards | ok |
+| Gun projectile | Gun projectile         | The main character shoots 4 bullets in one line if you press any button on the mouse once      | The main character shoots 4 bullets in one line if you press any button on the mouse once    | ok      |
+| Gun projectile | Gun projectile upgrade 1| After the first upgrade, the main character shoots 8 bullets in two lines if you press any button on the mouse once  | After the upgrade, the main character shoots 8 bullets in two lines if you press any button on the mouse once  | ok      |
+| Gun projectile | Gun projectile upgrade 2| After the second upgrade, the main character shoots 12 bullets in three separate lines if you press any button on the mouse once  | After the second upgrade, the main character shoots 12 bullets in three separate lines if you press any button on the mouse once  | ok |
 
 ## Black Box Tests on Print text "Win" or "Lose"
 
@@ -157,6 +177,8 @@ Post conditions: The player can fire multiple projectiles at once.
 | Sound Effects | Weapon Upgrade | Sound effect plays when weapon upgrade is ready | Sound effect plays when weapon upgrade is ready | ok |
 | Sound Effects | Gun shot | Sound effect plays when the gun fires | Sound effect plays when the gun fires | ok |
 | Sound Effects | Player hit | Sound effect plays when the player is hit | Sound effect plays when the player is hit | ok |
+| Sound Effects | Player wins | Sound effect plays when the player wins | Sound effect plays when the player wins | ok |
+| Sound Effects | Player loses | Sound effect plays when the player dies | Sound effect plays when the player is dies | ok |
 
 ## Black Box Tests on Obstacles
 
@@ -164,7 +186,7 @@ Post conditions: The player can fire multiple projectiles at once.
 | -- | -- | -- | -- | -- |
 | Obstacles | Collision with Player | Player cannot move through obstacles | Player cannot move through obstacles | ok |
 | Obstacles | Collision with Zombies | Zombies cannot move through obstacles | Zombies cannot move through obstacles | ok |
-| Obstacles | Projectile interaction | Projectiles cannot move through obstacles | Projectiles cannot move through obstacles | ok |
+| Obstacles | Projectile interaction | Projectiles cannot fire through obstacles | Projectiles cannot fire through obstacles | ok |
 
 
 
