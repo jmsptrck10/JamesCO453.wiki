@@ -132,9 +132,9 @@ Post conditions: The player can fire multiple projectiles at once.
 
 | Test           | Data                   | Expected Result                                    | Actual Result                                    | Comment |
 |----------------|------------------------|----------------------------------------------------|--------------------------------------------------|---------|
-| Gun projectile | Gun projectile         | The main character shoots one bullet towards      | The main character shoots one bullet towards    | ok      |
-| Gun projectile | Gun projectile upgrade 1| After the upgrade, the main character shoots two bullets towards | After the upgrade, the main character shoots two bullets towards | ok      |
-| Gun projectile | Gun projectile upgrade 2| After the second upgrade, the main character shoots three bullets towards | After the second upgrade, the main character shoots three bullets towards | ok |
+| Gun projectile | Gun projectile         | The main character shoots 4 bullets in one line towards      | The main character shoots 4 bullets in one line towards    | ok      |
+| Gun projectile | Gun projectile upgrade 1| After the upgrade, the main character shoots 4 bullets each in 2 lines towards | After the upgrade, the main character shoots 4 bullets each in 2 lines towards | ok      |
+| Gun projectile | Gun projectile upgrade 2| After the second upgrade, the main character shoots 4 bullets each in 3 lines towards | After the second upgrade, the main character shoots 4 bullets each in 3 lines towards | ok |
 
 ## Black Box Tests on Print text "Win" or "Lose"
 
